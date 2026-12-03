@@ -1,0 +1,6 @@
+{
+  "name": "Quảng Nam Du Ký — Khám Phá Di Sản & Ẩm Thực",
+  "description": "Trang web tương tác khám phá du lịch, kiến trúc 3D và ẩm thực đặc sản tỉnh Quảng Nam dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
